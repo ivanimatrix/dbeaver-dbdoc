@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.4"?>
+<plugin>
+  <extension point="org.eclipse.ui.commands">
+    <command id="dbdoc.generate" name="%command.dictionary"/>
+    <command id="dbdoc.generateMer" name="%command.mer"/>
+  </extension>
+  <extension point="org.eclipse.ui.handlers">
+    <handler commandId="dbdoc.generateMer" class="dbdoc.MerHandler"/>
+    <handler commandId="dbdoc.generate" class="dbdoc.GenerateHandler"/>
+  </extension>
+  <extension point="org.eclipse.ui.menus">
+    <menuContribution locationURI="popup:org.eclipse.ui.popup.any?after=additions">
+      <command commandId="dbdoc.generate" label="%command.dictionary">
+        <visibleWhen checkEnabled="false">
+          <with variable="selection">
+            <iterate operator="and" ifEmpty="false">
+              <instanceof value="org.jkiss.dbeaver.model.navigator.DBNDatabaseNode"/>
+            </iterate>
+          </with>
+        </visibleWhen>
+      </command>
+      <command commandId="dbdoc.generateMer" label="%command.mer">
+        <visibleWhen checkEnabled="false">
+          <with variable="selection">
+            <iterate operator="and" ifEmpty="false">
+              <instanceof value="org.jkiss.dbeaver.model.navigator.DBNDatabaseNode"/>
+            </iterate>
+          </with>
+        </visibleWhen>
+      </command>
+    </menuContribution>
+  </extension>
+</plugin>

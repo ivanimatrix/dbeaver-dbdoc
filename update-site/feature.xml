@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feature id="dbdoc.feature" label="DB Documentation (dbdoc)" version="1.7.0" provider-name="dbdoc">
+  <description>Data dictionary and Entity-Relationship model documents (HTML and Word) for DBeaver.</description>
+  <license>Apache License 2.0 - https://www.apache.org/licenses/LICENSE-2.0</license>
+  <plugin id="dbdoc" version="1.7.0" unpack="false"/>
+</feature>
