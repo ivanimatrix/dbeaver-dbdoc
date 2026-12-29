@@ -1,11 +1,3 @@
----
-page: A4
-orientation: portrait
-margin: 25
-mode: page
-size: 12
-lang: es
----
 
 # dbdoc: documentación de bases de datos para DBeaver
 
